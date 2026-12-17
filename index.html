@@ -198,15 +198,16 @@ a:hover{text-decoration:underline}
 .row span:last-child{color:var(--label2);text-align:right}
 footer.legal{padding:20px calc(var(--g) + var(--sr)) calc(20px + env(safe-area-inset-bottom,0px)) calc(var(--g) + var(--sl));font-size:13px;color:var(--label2);background:var(--bg2);border-top:.5px solid var(--sep)}
 footer.legal .wrap{max-width:980px}
+a.row{color:var(--label)}a.row:hover{text-decoration:none;background:color-mix(in srgb,var(--tint) 8%,transparent)}
 </style>
 <section class="band" id="contact" aria-labelledby="contact-h"><div class="wrap">
  <h2 id="contact-h">Contact</h2>
  <p class="sub">Hiring for IT support, systems administration, or a school or public-sector IT team? I'd like to hear about it.</p>
  <div class="group">
-  <div class="row"><span>Email</span><span>Add before sharing</span></div>
-  <div class="row"><span>LinkedIn</span><span>Add before sharing</span></div>
-  <div class="row"><span>GitHub</span><span>Add before sharing</span></div>
- </div>
+  <a class="row" href="mailto:jobs@michaelgnzz.me"><span>Email</span><span>you@example.com ›</span></a>
+  <a class="row" href="https://www.linkedin.com/in/gnzz-michael/" target="_blank" rel="noopener"><span>LinkedIn</span><span>your-profile ›</span></a>
+  <a class="row" href="https://github.com/mike-gnzz" target="_blank" rel="noopener"><span>GitHub</span><span>yourusername ›</span></a>
+</div>
 </div></section>
 <footer class="legal"><div class="wrap">Michael Gonzalez · Los Angeles area · English and Spanish</div></footer>
 
