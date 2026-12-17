@@ -1,208 +1,263 @@
-
 <!DOCTYPE html>
 <html lang="en">
-<head> 
-    <title>Michael Gonzalez</title>
-    <meta charset="utf-8">
-    <!-- bootsrap CDN-->
-    <meta name="viewport" content="width=device-width, inital-scale=1">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
-    <!--font awesome-->
-    <script src="https://kit.fontawesome.com/1ba86f451d.js" crossorigin="anonymous"></script>
-    <!--linking css file-->
-    <link rel="stylesheet" href="style.css">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<title>Michael Gonzalez portfolio</title>
+<meta name="claude:search" content="A one-page IT portfolio for recruiters: summary, headline numbers, case studies of K-12 systems administration work, skills, personal engineering projects, experience and contact. Clean product-page style following platform interface guidelines, with large type, light gray and white sections, rounded tiles and a menu sheet on phones. Also known as a resume website or personal portfolio.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#fff,#000);--bg2:light-dark(#f2f2f7,#1c1c1e);--card:light-dark(#fff,#2c2c2e);
+ --label:light-dark(#000,#fff);--label2:light-dark(rgba(60,60,67,.75),rgba(235,235,245,.7));
+ --sep:light-dark(rgba(60,60,67,.29),rgba(84,84,88,.65));--tint:light-dark(#007aff,#0a84ff);
+ --sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--g:max(20px,5vw)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@media (prefers-contrast:more){:root{--label2:light-dark(#3a3a3c,#d1d1d6);--sep:light-dark(#8e8e93,#8e8e93);--tint:light-dark(#0040dd,#409cff)}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--label);font:17px/1.41 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;letter-spacing:-.022em;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.band{padding:clamp(48px,8vw,96px) calc(var(--g) + var(--sr)) clamp(48px,8vw,96px) calc(var(--g) + var(--sl))}
+.wrap{max-width:980px;margin:0 auto}
+h1,h2,h3{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,system-ui,sans-serif;margin:0}
+h2{font-size:clamp(28px,4.5vw,40px);line-height:1.1;font-weight:700;letter-spacing:-.025em}
+.sub{font-size:clamp(17px,2vw,19px);color:var(--label2);margin:8px 0 0;max-width:640px}
+a{color:var(--tint);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--tint);outline-offset:3px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
-
 <body>
-    <nav class="navbar navbar-expand-lg fixed-top navbarScroll navbar-dark">
-        <div class="container">
-            <a class="navbar-brand" href="#">Michael</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item active">
-                        <a class="nav-link" href="#home">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#about">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#services">Contributions</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#portfolio">Portfolio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact</a>
-                    </li>
-                </ul>
-                
-            </div>
-        </div>
-    </nav>
-    <section class="container-fluid section bgimage" id="home">
-        <div class="row">
-            <div class="col-lg-12- col-md-12 col-sm-12 col-xs-12 hero_text">
-                <h2 class="hero_title">Hello, my name is Michael</h2>
-                <p class="hero_desc">I am a professional freelance data analyst in Los Angeles.</p>
-            </div>
-        </div>
-    </section>
-    
-    <!-- about section-->
-     <section class="container mt-4 pt-4 section" id="about">
-        <h1 class="text-center">About Me</h1>
-        <div class="row mt-4">
-            <div class="col-lg-6">
-                <img src="images/about_image.jpg" class="image_about" alt="">
-            </div>
-            <div class="col-lg-6">
-                <p>Seasoned collaborator experienced in meeting needs, 
-                    improving processes and exceeding requirements in team environments. 
-                    Diligent worker with strong communication and task prioritization skills 
-                </p>
-                <div class="row mt-3">
-                    <div class="col-md-6">
-                        <ul>
-                            <li>Rock climbing</li>
-                            <li>Formula 1 racing</li>
-                            <li>Star Wars</li>
-                        </ul>
-                    </div>
-                    <div class="col-md-6">
-                        <ul>
-                            <li>Python Programming</li>
-                            <li>Excel functions</li>
-                            <li>Data Analysis</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-     </section>
 
-     <!-- Contributions section -->
+<style>
+.bar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 78%,transparent);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:.5px solid var(--sep);padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-reduced-transparency:reduce){.bar{background:var(--bg);backdrop-filter:none;-webkit-backdrop-filter:none}}
+.bar .in{padding:0 calc(var(--g) + var(--sr)) 0 calc(var(--g) + var(--sl))}
+.bar .row2{display:flex;align-items:center;gap:8px;max-width:980px;margin:0 auto;min-height:52px}
+.bar .name{font-weight:600;font-size:17px;color:var(--label);margin-right:auto;min-height:44px;display:flex;align-items:center}
+.bar .name:hover{text-decoration:none}
+.links{display:flex;gap:4px}
+.links a{color:var(--label);font-size:15px;min-height:44px;display:flex;align-items:center;padding:0 10px;border-radius:8px}
+.links a:last-child{padding-right:0}
+.links a:hover{text-decoration:none;color:var(--tint)}
+#menu{display:none;min-width:44px;min-height:44px;border:0;background:none;color:var(--tint);font:inherit;font-size:17px;padding:0 4px;cursor:pointer}
+@media(max-width:700px){
+ .links{display:none}
+ #menu{display:block}
+ .links.open{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:var(--bg2);padding:8px calc(var(--g) + var(--sr)) 12px calc(var(--g) + var(--sl));border-bottom:.5px solid var(--sep);gap:0;box-shadow:0 12px 24px rgba(0,0,0,.12)}
+ .links.open a{font-size:17px;padding:0 4px;border-bottom:.5px solid var(--sep);border-radius:0;min-height:48px}
+ .links.open a:last-child{border-bottom:0}
+}
+</style>
+<nav class="bar" aria-label="Sections"><div class="in"><div class="row2">
+ <a class="name" href="#top">Michael Gonzalez</a>
+ <div class="links" id="links"><a href="#work">Work</a><a href="#dashboard">Dashboard</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+ <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+</div></div></nav>
 
-     <section class="container section" id="contributions">
-        <h1 class="text-center">Contributions</h1>
-        <div class="row">
-            <div class="col-lg-4 mt-4">
-                <div class="card contributionsText">
-                    <div class="card-body">
-                        <i class=" fa-solid contributionsIcon fa-book"></i>
-                        <h4 class="card-title mt-3">Research Contributions</h4>
-                        <p class="card-text mt-3">Please find samples of my research contributions behind this card.
-                        </p>
-                    </div>
-                </div>  
-            </div>
-            <div class="col-lg-4 mt-4">
-                <div class="card contributionsText">
-                    <div class="card-body">
-                        <i class='fas contributionsIcon fa-layer-group'></i>
-                        <h4 class="card-title mt-3">Operational Procedure</h4>
-                        <p class="card-text mt-3">Some examples of how I improved operational procedure using various tools and automation.
-                        </p>
-                    </div>
-                </div>  
-            </div>
-        </div>
-    </section>
+<style>
+.hero{padding-bottom:0}
+.hero .eyebrow{font-size:17px;font-weight:600;color:var(--tint)}
+.hero h1{font-size:clamp(40px,7vw,64px);line-height:1.05;font-weight:700;letter-spacing:-.03em;margin-top:6px}
+.hero .sub{font-size:clamp(19px,2.4vw,22px);max-width:720px;margin-top:14px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;font-size:17px;font-weight:600}
+.btn.fill{background:var(--tint);color:#fff}
+.btn.tinted{background:color-mix(in srgb,var(--tint) 14%,transparent);color:var(--tint)}
+.btn:hover{text-decoration:none;filter:brightness(1.06)}
+@media(max-width:480px){.btn{flex:1 1 100%}}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:clamp(36px,6vw,56px);padding-bottom:clamp(48px,8vw,96px)}
+@media(max-width:820px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.metric{background:var(--bg2);border-radius:16px;padding:18px 16px}
+.metric b{display:block;font-size:clamp(24px,2.9vw,30px);font-weight:700;letter-spacing:-.03em;line-height:1.1}
+.metric span{display:block;color:var(--label2);font-size:15px;margin-top:4px;line-height:1.3}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+ <div class="eyebrow">IT systems administrator · Los Angeles</div>
+ <h1>Michael Gonzalez</h1>
+ <p class="sub">I run Google Workspace, a Chromebook fleet, networking vendors and state testing for a charter middle school in Los Angeles County, with no other IT staff. I also build the tools it needs.</p>
+ <div class="actions"><a class="btn fill" href="#work">See the work</a><a class="btn tinted" href="#contact">Get in touch</a></div>
+ <div class="metrics" id="stats"></div>
+</div></header>
 
-    <!-- portfolio section-->
-    <section class="section" id="portfolio">
-        <div class="container mt-3">
-            <h1 class="text-center">Portfolio</h1>
-            <div class="row">
-                <div class="col-lg-4 mt-4">
-                    <div class="card">
-                        <img class="card-img-top" src="images/portfolioImage1.jpeg" alt="Card image" style="width:100%">
-                        <div class="card-body">
-                            <h4 class="card-title">Fifa Transfer search dummy</h4>
-                            <p class="card-text">Dummy tool based on the EAFC video game transfer tool using real world player data.</p>
-                            <div class="text-center">
-                                <a href="#" class="btn btn-success">Link</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+<style>
+.alt{background:var(--bg2)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px}
+@media(max-width:700px){.cards{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border-radius:20px;padding:24px}
+.card .tag{font-size:13px;font-weight:600;color:var(--tint);letter-spacing:-.01em}
+.card h3{font-size:20px;line-height:1.25;font-weight:600;margin:4px 0 10px;letter-spacing:-.02em}
+.card p{margin:0;color:var(--label2);font-size:16px;line-height:1.45}
+.card .res{margin-top:12px;padding-top:12px;border-top:.5px solid var(--sep);color:var(--label);font-weight:600;font-size:16px}
+.foot{color:var(--label2);font-size:13px;margin-top:24px;max-width:640px}
+</style>
+<section class="band alt" id="work" aria-labelledby="work-h"><div class="wrap">
+ <h2 id="work-h">Work</h2>
+ <p class="sub">What broke or was missing, what I did, and what changed.</p>
+ <div class="cards" id="cases"></div>
+ <p class="foot">I set the requirements, design, deployment, testing and debugging for the tools here and use AI-assisted development for much of the code. Student and staff data never leaves the school's systems.</p>
+</div></section>
 
-                <div class="col-lg-4 mt-4">
-                    <div class="card">
-                        <img class="card-img-top" src="images/portfolioImage4.jpeg" alt="Card image" style="width:100%">
-                        <div class="card-body">
-                            <h4 class="card-title">Grocery Buddy</h4>
-                            <p class="card-text">App that takes a recipe list and returns a grocery list</p>
-                            <div class="text-center">
-                                <a href="#" class="btn btn-success">Link</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+<style>
+.list{margin:32px 0 0;padding:0;list-style:none;border-top:.5px solid var(--sep)}
+.list li{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:4px 24px;padding:16px 0;border-bottom:.5px solid var(--sep)}
+.list h3{font-size:17px;font-weight:600;letter-spacing:-.02em}
+.list p{margin:0;color:var(--label2)}
+@media(max-width:600px){.list li{grid-template-columns:minmax(0,1fr)}}
+</style>
 
-                <div class="col-lg-4 mt-4">
-                    <div class="card">
-                        <img class="card-img-top" src="images/portfolioImage3.jpeg" alt="Card image" style="width:100%">
-                        <div class="card-body">
-                            <h4 class="card-title">Formula 1 driver performance analysis</h4>
-                            <p class="card-text">Analysis of driver performances across various races.</p>
-                            <div class="text-center">
-                                <a href="#" class="btn btn-success">Link</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>     
-    </section>
+<style>
+.feat .shot{display:block;width:100%;height:auto;border-radius:16px;border:.5px solid var(--sep);background:var(--bg2)}
+.feat figure{margin:0}
+.feat figcaption{font-size:13px;color:var(--label2);margin-top:8px}
+.hero-shot{margin-top:32px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+@media(max-width:600px){.pair{grid-template-columns:minmax(0,1fr)}}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:32px}
+@media(max-width:820px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+@media(max-width:700px){.cols{grid-template-columns:minmax(0,1fr)}}
+.cols ul{margin:8px 0 0;padding-left:20px;color:var(--label2);font-size:16px}
+.cols li{margin-bottom:8px}
+.cols li b{color:var(--label);font-weight:600}
+</style>
+<section class="band feat" id="dashboard" aria-labelledby="dash-h"><div class="wrap">
+ <div class="eyebrow" style="font-size:17px;font-weight:600;color:var(--tint)">Featured build</div>
+ <h2 id="dash-h">Classroom dashboard</h2>
+ <p class="sub">A single-file classroom display app that replaced a paid subscription. Double-click it and it runs: no install, no server, no account, and all data stays on the device.</p>
+ <figure class="hero-shot"><img class="shot" src="img/dashboard-main.webp" width="1600" height="1000" alt="Classroom dashboard showing a warm-up problem, a countdown timer, a random student picker, today's standard, the learning goal and homework, laid out as tiles"><figcaption>Main display during class. Student names are sample data.</figcaption></figure>
+ <div class="pair">
+  <figure><img class="shot" src="img/dashboard-whiteboard.webp" width="1600" height="1000" loading="lazy" alt="Whiteboard view with a two-step equation solved in stylus ink and a floating timer window"><figcaption>Whiteboard with stylus ink and a floating timer.</figcaption></figure>
+  <figure><img class="shot" src="img/dashboard-dark.webp" width="1600" height="1000" loading="lazy" alt="The same dashboard in a dark theme"><figcaption>Dark theme.</figcaption></figure>
+ </div>
+ <div class="facts">
+  <div class="metric"><b>$25/mo</b><span>subscription replaced for about 3 teachers</span></div>
+  <div class="metric"><b>All staff</b><span>rolled out with training and a README</span></div>
+  <div class="metric"><b>~45</b><span>Playwright regression suites</span></div>
+  <div class="metric"><b>2.3 MB</b><span>one HTML file, no build step</span></div>
+ </div>
+ <div class="cols">
+  <div class="card"><h3>What teachers get</h3><ul>
+   <li><b>Lesson tiles</b> on a 12×8 grid for the warm-up, standard, learning goal and homework, with content saved per period.</li>
+   <li><b>Timers</b>: countdown, stopwatch and a count-to-the-bell clock, plus a floating corner window that stays over the whiteboard.</li>
+   <li><b>Random picker</b> for calling on students and making groups; everyone is called before anyone repeats.</li>
+   <li><b>Whiteboard</b> with pressure-sensitive pen, typed text, multiple pages, and PDF highlighting and insertion that work offline.</li>
+   <li><b>California standards</b> built in for core subjects (729 in math), and teachers can add any that are missing.</li>
+  </ul></div>
+  <div class="card"><h3>How it's built</h3><ul>
+   <li><b>Plain HTML, CSS and JavaScript</b> with no framework and no runtime dependencies except Mozilla's PDF.js, inlined so annotation works offline.</li>
+   <li><b>One serializable state object</b> drives the app; storage is local with optional folder sync and full export and import. Ink is saved in IndexedDB.</li>
+   <li><b>Grid layout engine</b> that resolves tile collisions by pushing, swapping or repacking.</li>
+   <li><b>Two-axis binary-search autofit</b> keeps every tile readable from the back of the room at any size.</li>
+   <li><b>Stylus-first input</b> on Pointer Events: palm rejection by contact size and pen proximity, automatic page lock, pen-only control presses, browser zoom suppressed.</li>
+  </ul></div>
+ </div>
+ <p class="foot">Piloted with 2 teachers for usability testing, then given to all staff. Each fix came from watching it fail in real use on a Surface and an iPad.</p>
+</div></section>
 
-    <!-- contact section-->
-    <section id="contact">
-        <div class="container mt-3 contactContent">
-            <h1 class="text-center">Contact Me</h1>
+<section class="band alt" id="skills" aria-labelledby="skills-h"><div class="wrap">
+ <h2 id="skills-h">Skills</h2>
+ <p class="sub">Admin, endpoints, networks, and the code that ties them together.</p>
+ <ul class="list" id="skillgrid"></ul>
+</div></section>
 
-            <div class="row mt-4">
-                <div class="col-lg-6">
-                    <div style="max-width:100%;overflow:hidden;color:red;width:500px;height:500px;">
-                        <div id="embedmap-canvas" style="height:100%; width:100%;max-width:100%;">
-                            <iframe style="height:100%;width:100%;border:0;" frameborder="0" src="https://www.google.com/maps/embed/v1/place?q=Los+Angeles,+CA,+USA&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8">
-                            </iframe>
-                        </div>
-                        <a class="googlemaps-html" href="https://www.embed-map.com" id="get-data-forembedmap">https://www.embed-map.com</a>
-                        <style>#embedmap-canvas img{max-width:none!important;background:none!important;font-size: inherit;font-weight:inherit;}
-                        </style>
-                    </div>
-                </div>
+<style>
+.cards.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.cards.three{grid-template-columns:minmax(0,1fr)}}
+.proj{display:flex;flex-direction:column}
+.proj h3{font-size:22px;margin-bottom:2px}
+.proj .what{color:var(--label2);margin-bottom:12px}
+.proj ul{margin:0 0 16px;padding-left:20px;font-size:16px}
+.proj li{margin-bottom:6px}
+.proj .stack{margin-top:auto;font-size:13px;color:var(--label2)}
+</style>
+<section class="band" id="projects" aria-labelledby="proj-h"><div class="wrap">
+ <h2 id="proj-h">Personal projects</h2>
+ <p class="sub">Self-hosted on my own Linux machine, with the same security habits I use at work.</p>
+ <div class="cards" id="projgrid"></div>
+</div></section>
 
-                <div class="col-lg-6">
-                    <!-- form fields -->
-                    <form>
-                        <input type="text" class="form-control form-control-lg" placeholder="Name">
-                        <input type="email" class="form-control mt-3" placeholder="Email">
-                        <input type="text" class="form-control mt-3" placeholder="Subject">
-                        <div class="mb-3 mt-3">
-                            <textarea class="form-control" rows="5" id="comment" name="text" placeholder="Project Details"></textarea>
-                        </div>
-                    </form>
-                    <button type="button" class="btn btn-success mt-3">Contact Me</button> 
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- footer section-->
-    <footer id="footer">
-        <div class="container-fluid">
-            <!-- social media icons -->
-            <div class="social-icons mt-4">
-                <a href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                
-            </div>
-        </div>
-    </footer>
-    <script src="script/script.js"></script>
+<style>
+#tl .when{color:var(--label2);font-size:15px}
+#tl .org{color:var(--label2)}
+.note{color:var(--label2);margin-top:20px}
+</style>
+<section class="band alt" id="experience" aria-labelledby="exp-h"><div class="wrap">
+ <h2 id="exp-h">Experience</h2>
+ <ol class="list" id="tl"></ol>
+ <p class="note">Certifications: CompTIA Network+ and Security+ planned.</p>
+</div></section>
+
+<style>
+.group{background:var(--bg2);border-radius:12px;margin-top:28px;overflow:hidden;max-width:560px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:52px;padding:0 16px;border-bottom:.5px solid var(--sep)}
+.row:last-child{border-bottom:0}
+.row span:last-child{color:var(--label2);text-align:right}
+footer.legal{padding:20px calc(var(--g) + var(--sr)) calc(20px + env(safe-area-inset-bottom,0px)) calc(var(--g) + var(--sl));font-size:13px;color:var(--label2);background:var(--bg2);border-top:.5px solid var(--sep)}
+footer.legal .wrap{max-width:980px}
+</style>
+<section class="band" id="contact" aria-labelledby="contact-h"><div class="wrap">
+ <h2 id="contact-h">Contact</h2>
+ <p class="sub">Hiring for IT support, systems administration, or a school or public-sector IT team? I'd like to hear about it.</p>
+ <div class="group">
+  <div class="row"><span>Email</span><span>Add before sharing</span></div>
+  <div class="row"><span>LinkedIn</span><span>Add before sharing</span></div>
+  <div class="row"><span>GitHub</span><span>Add before sharing</span></div>
+ </div>
+</div></section>
+<footer class="legal"><div class="wrap">Michael Gonzalez · Los Angeles area · English and Spanish</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const stats=[["252","Google accounts administered"],["77","students' testing restored mid-outage"],["~$5,000/yr","add-on cost avoided"],["3.9% → 13.7%","schoolwide math proficiency"]];
+document.getElementById('stats').innerHTML=stats.map(s=>`<div class="metric"><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join('');
+
+const cases=[
+ ["State testing","Restored state testing during a live outage","Students hit secure-browser errors partway into the state test. I traced it to a legacy kiosk app deployed instead of the vendor's current one, applied the vendor fix, brought out-of-date devices into compliance, then wrote an SOP and incident log.","77 students tested on schedule."],
+ ["Identity","Rebuilt a 252-user Google Workspace","A flat directory made every policy change manual. I designed role- and grade-based organizational units and moved legacy units with GAM7 when they couldn't be deleted.","Policy now targets the right people in one place."],
+ ["Automation","Report cards without the add-on","The school's information system covered attendance only; grades needed an add-on quoted at about $5,000 a year. I built gradebooks, print-ready report cards, batch PDF export and role-based edit locks in Google Sheets and Apps Script.","6 teachers, 13 classes, no add-on purchased."],
+ ["Governance","Board accounts cleaned up for compliance","Board members had duplicate accounts during a charter renewal. I audited 11 members, found active accounts with GAM inbox searches, forwarded 7 retired accounts, and created a board group and unit.","One verified way to reach the whole board."],
+ ["Web and accessibility","A compliant board meetings page","Public meeting law requires accessible, findable agendas. I built a custom page with machine-readable agendas, fixed WCAG 2.1 AA issues found in WAVE, and made it editable by non-technical staff.","Addressed a governance finding."],
+ ["Networking","Classroom Wi-Fi outage traced to DHCP","Pages hung on student Chromebooks until restarts. I ruled out device policy and DNS, found no IP lease on the student VLAN while staff on the same access points were fine, and confirmed the separation with a subnet test.","Escalated with evidence; teachers got a working stopgap."],
+ ["Privacy","Data access by role","Staff needed the master spreadsheet, which holds sensitive student records. I built a dashboard with three permission tiers checked on the server, without ever viewing the data.","Protected records stay with the people who need them."],
+ ["Investigation","A misuse report settled with evidence","A student reported others using his assigned Chromebook. I used audit logs and device sign-in history to identify each user, date and session length, and reported by initials only.","Facts instead of hearsay, with privacy intact."]
+];
+document.getElementById('cases').innerHTML=cases.map(c=>`<article class="card"><div class="tag">${esc(c[0])}</div><h3>${esc(c[1])}</h3><p>${esc(c[2])}</p><p class="res">${esc(c[3])}</p></article>`).join('');
+
+const skills=[
+ ["Identity and admin","Google Workspace super admin, OU design, Chrome policy, Audit and Investigation, GAM7"],
+ ["Endpoints","ChromeOS fleet and kiosk apps, Windows 10/11, macOS, printers and scan-to-email"],
+ ["Networking","VLANs, DHCP troubleshooting, Cisco Meraki environment, ISP escalation, ufw"],
+ ["Automation","Google Apps Script, JavaScript, Python, Flask, SQLite, Playwright, Git"],
+ ["Security and compliance","FERPA, SOPIPA, COPPA, CIPA, role-based access, TLS, AES-256, WCAG 2.1 AA"],
+ ["Documentation","Runbooks, SOPs, incident logs, policy drafting, training non-technical staff"]
+];
+document.getElementById('skillgrid').innerHTML=skills.map(s=>`<li><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></li>`).join('');
+
+const projs=[
+ ["Pocket Ledger","Encrypted personal finance app",["AES-256 with a key that's never stored","HTTPS through Caddy, home-network-only firewall","42-check regression suite before every release"],"Linux · Python · JavaScript · Caddy"],
+ ["Grocery Compare","Prices across 8 stores",["Hashed passwords, lockout after 5 failed tries","CSRF, CSP and SSRF protections","systemd service, network-restricted access"],"Python · Flask · SQLite"]
+];
+document.getElementById('projgrid').innerHTML=projs.map(p=>`<article class="card proj"><h3>${esc(p[0])}</h3><div class="what">${esc(p[1])}</div><ul>${p[2].map(i=>`<li>${esc(i)}</li>`).join('')}</ul><div class="stack">${esc(p[3])}</div></article>`).join('');
+
+const tl=[
+ ["Jan 2025 – present","Chief Technology Officer and Math Teacher","Charter middle school, Los Angeles County"],
+ ["2024","AI Data Annotator and Model Evaluator","DataAnnotation.tech (freelance)"],
+ ["2022 – 2023","Cargo tracking and reporting automation","Kintetsu World Express"],
+ ["2017","Intern, budget forecasting","Northrop Grumman"]
+];
+document.getElementById('tl').innerHTML=tl.map(t=>`<li><div class="when">${esc(t[0])}</div><div><h3>${esc(t[1])}</h3><p class="org">${esc(t[2])}</p></div></li>`).join('');
+
+const btn=document.getElementById('menu'),links=document.getElementById('links');
+const setOpen=o=>{links.classList.toggle('open',o);btn.setAttribute('aria-expanded',o);btn.textContent=o?'Done':'Menu'};
+btn.addEventListener('click',()=>setOpen(!links.classList.contains('open')));
+links.addEventListener('click',e=>{if(e.target.closest('a'))setOpen(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false)});
+}
+</script>
 </body>
-
 </html>
